@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Sentence Transformation Quiz</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      padding-top: 2rem;
+      background: linear-gradient(to bottom, #a1c4fd, #c2e9fb);
+    }
+  </style>
+</head>
+<body class="flex flex-col items-center min-h-screen">
+  <div class="bg-white p-8 rounded-xl shadow-2xl w-full max-w-3xl border-4 border-indigo-300">
+    <h1 class="text-3xl font-extrabold mb-4 text-center text-purple-700">Advanced Sentence Transformation Quiz</h1>
+    <p class="text-center mb-6 text-lg font-semibold text-teal-600">Total Marks: 30 | Time: <span id="timer" class="text-pink-600">15:00</span> | Negative Marking: -0.25 per wrong answer</p>
+    <div id="quiz-container" class="space-y-8">
+      <!-- Question 1 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">1. Convert the simple sentence "She practiced tirelessly to win the award." into a complex sentence.</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q1" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) She practiced tirelessly and won the award.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q1" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) Because she wanted to win the award, she practiced tirelessly.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q1" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) She practiced tirelessly, winning the award.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q1" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) She practiced tirelessly or lost the award.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 2 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">2. Which option transforms the compound sentence "He worked hard, but he felt anxious." into a complex sentence?</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q2" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) He worked hard and felt anxious.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q2" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) Although he worked hard, he felt anxious.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q2" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) He worked hard, feeling anxious.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q2" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) He worked hard or he felt anxious.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 3 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">3. Simplify the complex sentence "Since the storm was severe, they canceled the event." into a simple sentence.</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q3" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) The storm was severe, so they canceled the event.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q3" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) They canceled the event due to the severe storm.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q3" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) The storm being severe, they canceled the event.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q3" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) They canceled the event because of the storm.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 4 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">4. Convert the simple sentence "The artist created a masterpiece to gain recognition." into a compound sentence.</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q4" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) The artist who created a masterpiece gained recognition.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q4" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) The artist created a masterpiece and gained recognition.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q4" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) Since the artist created a masterpiece, she gained recognition.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q4" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) The artist created a masterpiece, gaining recognition.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 5 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">5. Which sentence correctly transforms the complex sentence "Although she was exhausted, she continued working." into a compound sentence?</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q5" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) She was exhausted, yet she continued working.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q5" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) Being exhausted, she continued working.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q5" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) She continued working despite her exhaustion.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q5" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) She was exhausted because she continued working.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 6 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">6. Identify the simple sentence equivalent to the compound sentence "The team collaborated effectively, and they completed the project."</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q6" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) The team collaborated effectively to complete the project.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q6" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) The team, which collaborated effectively, completed the project.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q6" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) The team collaborated effectively, so they completed the project.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q6" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) The team collaborated and completed the project effectively.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 7 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">7. Which option transforms the simple sentence "The scientist researched diligently to achieve a breakthrough." into a complex sentence?</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q7" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) The scientist researched diligently and achieved a breakthrough.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q7" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) The scientist who researched diligently achieved a breakthrough.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q7" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) The scientist researched diligently, achieving a breakthrough.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q7" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) The scientist researched diligently or failed to achieve a breakthrough.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 8 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">8. Simplify the compound sentence "The meeting was productive, yet issues remained unresolved." into a simple sentence.</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q8" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) The productive meeting left issues unresolved.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q8" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) The meeting was productive, so issues remained unresolved.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q8" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) Issues remained unresolved because the meeting was productive.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q8" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) Although the meeting was productive, issues remained unresolved.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 9 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">9. Convert the simple sentence "The explorer ventured boldly to discover new lands." into a complex sentence.</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q9" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) The explorer ventured boldly and discovered new lands.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q9" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) The explorer who ventured boldly discovered new lands.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q9" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) The explorer ventured boldly, discovering new lands.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q9" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) The explorer ventured boldly or failed to discover new lands.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 10 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">10. Which sentence correctly transforms the complex sentence "If you train consistently, you will succeed." into a compound sentence?</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q10" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) You train consistently, and you will succeed.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q10" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) Training consistently, you will succeed.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q10" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) You will succeed because you train consistently.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q10" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) You train consistently to succeed.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 11 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">11. Convert the compound sentence "The lecture was engaging, but the audience was distracted." into a simple sentence.</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q11" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) The engaging lecture had a distracted audience.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q11" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) The lecture was engaging, yet the audience was distracted.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q11" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) Although the lecture was engaging, the audience was distracted.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q11" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) The lecture being engaging, the audience was distracted.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 12 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">12. Which option transforms the simple sentence "The chef crafted a delectable dish to impress the critics." into a complex sentence?</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q12" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) The chef crafted a delectable dish and impressed the critics.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q12" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) The chef who crafted a delectable dish impressed the critics.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q12" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) The chef crafted a delectable dish, impressing the critics.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q12" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) The chef crafted a delectable dish or failed to impress the critics.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 13 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">13. Simplify the complex sentence "Unless you prepare thoroughly, you will fail." into a compound sentence.</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q13" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) You must prepare thoroughly, or you will fail.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q13" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) Preparing thoroughly, you will succeed.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q13" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) You will fail because you did not prepare thoroughly.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q13" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) You will succeed if you prepare thoroughly.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 14 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">14. Convert the simple sentence "The student studied diligently to pass the exam." into a compound sentence.</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q14" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) The student who studied diligently passed the exam.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q14" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) The student studied diligently and passed the exam.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q14" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) Since the student studied diligently, she passed the exam.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q14" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) The student studied diligently, passing the exam.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 15 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">15. Which option transforms the complex sentence "As the deadline approached, the team intensified efforts." into a compound sentence?</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q15" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) The deadline approached, so the team intensified efforts.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q15" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) The approaching deadline caused the team to intensify efforts.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q15" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) The team intensified efforts because of the deadline.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q15" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) The deadline approaching, the team intensified efforts.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 16 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">16. Simplify the compound sentence "The trial failed, but the researchers gained insights." into a simple sentence.</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q16" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) The failed trial provided the researchers with insights.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q16" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) The trial failed, so the researchers gained insights.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q16" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) The researchers gained insights because the trial failed.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q16" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) The trial failing, the researchers gained insights.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 17 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">17. Convert the simple sentence "The writer composed a novel to inspire readers." into a complex sentence.</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q17" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) The writer composed a novel and inspired readers.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q17" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) The writer who composed a novel inspired readers.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q17" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) The writer composed a novel, inspiring readers.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q17" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) The writer composed a novel or failed to inspire readers.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 18 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">18. Which option transforms the complex sentence "Provided that you study regularly, you will excel." into a compound sentence?</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q18" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) You study regularly, and you will excel.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q18" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) Studying regularly, you will excel.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q18" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) You will excel because you study regularly.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q18" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) You study regularly to excel.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 19 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">19. Simplify the compound sentence "The concert was mesmerizing, yet the crowd was restless." into a simple sentence.</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q19" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) The mesmerizing concert had a restless crowd.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q19" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) The concert was mesmerizing, so the crowd was restless.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q19" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) The crowd was restless because the concert was mesmerizing.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q19" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) Although the concert was mesmerizing, the crowd was restless.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 20 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">20. Convert the simple sentence "The engineer designed a bridge to withstand earthquakes." into a complex sentence.</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q20" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) The engineer designed a bridge and withstood earthquakes.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q20" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) The engineer who designed a bridge withstood earthquakes.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q20" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) The engineer designed a bridge that could withstand earthquakes.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q20" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) The engineer designed a bridge, withstanding earthquakes.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 21 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">21. Which option transforms the complex sentence "While the rain poured heavily, they stayed indoors." into a compound sentence?</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q21" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) The rain poured heavily, so they stayed indoors.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q21" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) The heavy rain caused them to stay indoors.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q21" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) They stayed indoors because of the rain.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q21" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) The rain pouring heavily, they stayed indoors.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 22 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">22. Simplify the compound sentence "The project was ambitious, but it faced delays." into a simple sentence.</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q22" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) The ambitious project faced delays.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q22" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) The project was ambitious, so it faced delays.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q22" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) The project faced delays because it was ambitious.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q22" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) Although the project was ambitious, it faced delays.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 23 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">23. Convert the simple sentence "The athlete trained rigorously to break the record." into a complex sentence.</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q23" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) The athlete trained rigorously and broke the record.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q23" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) The athlete who trained rigorously broke the record.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q23" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) The athlete trained rigorously, breaking the record.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q23" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) The athlete trained rigorously or failed to break the record.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 24 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">24. Which option transforms the complex sentence "If you don’t act swiftly, you will miss the opportunity." into a compound sentence?</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q24" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) You must act swiftly, or you will miss the opportunity.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q24" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) Acting swiftly, you will seize the opportunity.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q24" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) You will miss the opportunity because you didn’t act swiftly.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q24" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) You will seize the opportunity if you act swiftly.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 25 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">25. Simplify the compound sentence "The campaign was successful, yet it faced criticism." into a simple sentence.</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q25" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) The successful campaign faced criticism.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q25" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) The campaign was successful, so it faced criticism.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q25" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) The campaign faced criticism because it was successful.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q25" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) Although the campaign was successful, it faced criticism.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 26 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">26. Convert the simple sentence "The teacher explained the concept to clarify doubts." into a complex sentence.</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q26" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) The teacher explained the concept and clarified doubts.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q26" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) The teacher who explained the concept clarified doubts.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q26" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) The teacher explained the concept, clarifying doubts.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q26" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) The teacher explained the concept or failed to clarify doubts.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 27 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">27. Which option transforms the complex sentence "As long as you remain focused, you will achieve your goals." into a compound sentence?</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q27" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) You remain focused, and you will achieve your goals.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q27" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) Remaining focused, you will achieve your goals.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q27" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) You will achieve your goals because you remain focused.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q27" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) You remain focused to achieve your goals.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 28 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">28. Simplify the compound sentence "The festival was vibrant, but the weather was unpredictable." into a simple sentence.</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q28" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) The vibrant festival had unpredictable weather.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q28" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) The festival was vibrant, so the weather was unpredictable.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q28" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) The weather was unpredictable because the festival was vibrant.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q28" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) Although the festival was vibrant, the weather was unpredictable.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 29 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">29. Convert the simple sentence "The leader spoke confidently to motivate the team." into a complex sentence.</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q29" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) The leader spoke confidently and motivated the team.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q29" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) The leader who spoke confidently motivated the team.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q29" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) The leader spoke confidently, motivating the team.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q29" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) The leader spoke confidently or failed to motivate the team.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+      <!-- Question 30 -->
+      <div class="question bg-indigo-50 p-4 rounded-lg">
+        <p class="text-lg font-semibold text-indigo-800">30. Which option transforms the complex sentence "Whenever she faced challenges, she persevered." into a compound sentence?</p>
+        <div class="space-y-3">
+          <label class="flex items-center">
+            <input type="radio" name="q30" value="A" class="mr-2 text-indigo-600 focus:ring-indigo-500"> A) She faced challenges, and she persevered.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q30" value="B" class="mr-2 text-indigo-600 focus:ring-indigo-500"> B) Facing challenges, she persevered.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q30" value="C" class="mr-2 text-indigo-600 focus:ring-indigo-500"> C) She persevered because she faced challenges.
+          </label>
+          <label class="flex items-center">
+            <input type="radio" name="q30" value="D" class="mr-2 text-indigo-600 focus:ring-indigo-500"> D) She faced challenges to persevere.
+          </label>
+        </div>
+        <p class="feedback text-sm hidden"></p>
+      </div>
+    </div>
+    <button id="submit-btn" class="mt-6 w-full bg-gradient-to-r from-blue-500 to-purple-600 text-white py-3 rounded-lg hover:from-blue-600 hover:to-purple-700 transition duration-300">Submit</button>
+    <div id="result" class="mt-6 text-center hidden">
+      <p class="text-lg font-semibold text-teal-700">Your Score: <span id="score" class="text-pink-600"></span>/30</p>
+      <p class="text-lg font-semibold text-teal-700">Total Obtained Marks: <span id="total-marks" class="text-pink-600"></span>/30</p>
+      <p class="text-lg font-semibold text-teal-700">Correct Answers: <span id="correct-count" class="text-pink-600"></span></p>
+      <p class="text-lg font-semibold text-teal-700">Incorrect Answers: <span id="incorrect-count" class="text-pink-600"></span></p>
+      <p class="text-lg font-semibold text-teal-700">Skipped Answers: <span id="skipped-count" class="text-pink-600"></span></p>
+      <button id="restart-btn" class="mt-4 bg-gradient-to-r from-green-500 to-teal-500 text-white py-2 px-6 rounded-lg hover:from-green-600 hover:to-teal-600 transition duration-300">Restart Quiz</button>
+    </div>
+  </div>
+
+  <script>
+    const correctAnswers = {
+      q1: 'B',
+      q2: 'B',
+      q3: 'B',
+      q4: 'B',
+      q5: 'A',
+      q6: 'A',
+      q7: 'B',
+      q8: 'A',
+      q9: 'B',
+      q10: 'A',
+      q11: 'A',
+      q12: 'B',
+      q13: 'A',
+      q14: 'B',
+      q15: 'A',
+      q16: 'A',
+      q17: 'B',
+      q18: 'A',
+      q19: 'A',
+      q20: 'C',
+      q21: 'A',
+      q22: 'A',
+      q23: 'B',
+      q24: 'A',
+      q25: 'A',
+      q26: 'B',
+      q27: 'A',
+      q28: 'A',
+      q29: 'B',
+      q30: 'A'
+    };
+
+    const answerExplanations = {
+      q1: 'A complex sentence includes a dependent clause; "Because she wanted to win the award" is a dependent clause, making the sentence complex.',
+      q2: 'A complex sentence uses a subordinating conjunction like "although" to connect a dependent clause to an independent clause.',
+      q3: 'A simple sentence has one independent clause; "due to the severe storm" reduces the dependent clause to a prepositional phrase.',
+      q4: 'A compound sentence joins two independent clauses with a coordinating conjunction; "and gained recognition" adds a second independent clause.',
+      q5: 'A compound sentence uses a coordinating conjunction like "yet" to connect two independent clauses, maintaining the contrast.',
+      q6: 'A simple sentence uses a single independent clause; "to complete the project" simplifies the second clause into an infinitive phrase.',
+      q7: 'A complex sentence includes a relative clause; "who researched diligently" is a dependent clause modifying the scientist.',
+      q8: 'A simple sentence combines ideas into one clause; "left issues unresolved" integrates the second idea without a conjunction.',
+      q9: 'A complex sentence includes a relative clause; "who ventured boldly" is a dependent clause modifying the explorer.',
+      q10: 'A compound sentence uses a coordinating conjunction like "and" to join two independent clauses, showing a conditional relationship.',
+      q11: 'A simple sentence combines ideas into one clause; "had a distracted audience" integrates the second idea without a conjunction.',
+      q12: 'A complex sentence includes a relative clause; "who crafted a delectable dish" is a dependent clause modifying the chef.',
+      q13: 'A compound sentence uses a coordinating conjunction like "or" to join two independent clauses, showing a conditional outcome.',
+      q14: 'A compound sentence joins two independent clauses with a coordinating conjunction; "and passed the exam" adds a second independent clause.',
+      q15: 'A compound sentence uses a coordinating conjunction like "so" to connect two independent clauses, showing cause and effect.',
+      q16: 'A simple sentence combines ideas into one clause; "provided the researchers with insights" integrates the second idea without a conjunction.',
+      q17: 'A complex sentence includes a relative clause; "who composed a novel" is a dependent clause modifying the writer.',
+      q18: 'A compound sentence uses a coordinating conjunction like "and" to join two independent clauses, showing a conditional relationship.',
+      q19: 'A simple sentence combines ideas into one clause; "had a restless crowd" integrates the second idea without a conjunction.',
+      q20: 'A complex sentence includes a relative clause; "that could withstand earthquakes" is a dependent clause modifying the bridge.',
+      q21: 'A compound sentence uses a coordinating conjunction like "so" to connect two independent clauses, showing cause and effect.',
+      q22: 'A simple sentence combines ideas into one clause; "faced delays" integrates the second idea without a conjunction.',
+      q23: 'A complex sentence includes a relative clause; "who trained rigorously" is a dependent clause modifying the athlete.',
+      q24: 'A compound sentence uses a coordinating conjunction like "or" to join two independent clauses, showing a conditional outcome.',
+      q25: 'A simple sentence combines ideas into one clause; "faced criticism" integrates the second idea without a conjunction.',
+      q26: 'A complex sentence includes a relative clause; "who explained the concept" is a dependent clause modifying the teacher.',
+      q27: 'A compound sentence uses a coordinating conjunction like "and" to join two independent clauses, showing a conditional relationship.',
+      q28: 'A simple sentence combines ideas into one clause; "had unpredictable weather" integrates the second idea without a conjunction.',
+      q29: 'A complex sentence includes a relative clause; "who spoke confidently" is a dependent clause modifying the leader.',
+      q30: 'A compound sentence uses a coordinating conjunction like "and" to join two independent clauses, showing a cause-effect relationship.'
+    };
+
+    const submitBtn = document.getElementById('submit-btn');
+    const restartBtn = document.getElementById('restart-btn');
+    const resultDiv = document.getElementById('result');
+    const scoreSpan = document.getElementById('score');
+    const totalMarksSpan = document.getElementById('total-marks');
+    const correctCountSpan = document.getElementById('correct-count');
+    const incorrectCountSpan = document.getElementById('incorrect-count');
+    const skippedCountSpan = document.getElementById('skipped-count');
+    const timerDisplay = document.getElementById('timer');
+    const questions = document.querySelectorAll('.question');
+
+    let timeLeft = 15 * 60; // 15 minutes in seconds
+    let timer;
+
+    function startTimer() {
+      timer = setInterval(() => {
+        timeLeft--;
+        const minutes = Math.floor(timeLeft / 60);
+        const seconds = timeLeft % 60;
+        timerDisplay.textContent = `${minutes}:${seconds < 10 ? '0' : ''}${seconds}`;
+        if (timeLeft <= 0) {
+          clearInterval(timer);
+          submitQuiz(true);
+        }
+      }, 1000);
+    }
+
+    function calculateTotalMarks() {
+      let totalMarks = 0;
+      questions.forEach((question, index) => {
+        const selected = question.querySelector(`input[name="q${index + 1}"]:checked`);
+        if (selected) {
+          if (selected.value === correctAnswers[`q${index + 1}`]) {
+            totalMarks += 1; // +1 for correct answer
+          } else {
+            totalMarks -= 0.25; // -0.25 for wrong answer
+          }
+        }
+      });
+      return totalMarks.toFixed(2); // Return with 2 decimal places
+    }
+
+    function submitQuiz(timeUp = false) {
+      clearInterval(timer);
+      let score = 0;
+      let correctCount = 0;
+      let incorrectCount = 0;
+      let skippedCount = 0;
+
+      questions.forEach((question, index) => {
+        const selected = question.querySelector(`input[name="q${index + 1}"]:checked`);
+        const feedback = question.querySelector('.feedback');
+        const correctAnswer = correctAnswers[`q${index + 1}`];
+        const explanation = answerExplanations[`q${index + 1}`];
+
+        feedback.classList.add('hidden');
+        if (selected) {
+          if (selected.value === correctAnswer) {
+            score += 1;
+            correctCount += 1;
+            feedback.textContent = `Correct! ${explanation}`;
+            feedback.classList.remove('hidden', 'text-red-600', 'text-gray-600');
+            feedback.classList.add('text-green-600');
+          } else {
+            score -= 0.25;
+            incorrectCount += 1;
+            feedback.textContent = `Incorrect. The correct answer is ${correctAnswer}. ${explanation} (-0.25 marks)`;
+            feedback.classList.remove('hidden', 'text-green-600', 'text-gray-600');
+            feedback.classList.add('text-red-600');
+          }
+        } else {
+          skippedCount += 1;
+          feedback.textContent = `Not answered. The correct answer is ${correctAnswer}. ${explanation}`;
+          feedback.classList.remove('hidden', 'text-green-600', 'text-red-600');
+          feedback.classList.add('text-gray-600');
+        }
+      });
+
+      const totalMarks = calculateTotalMarks();
+      resultDiv.classList.remove('hidden');
+      scoreSpan.textContent = score.toFixed(2);
+      totalMarksSpan.textContent = totalMarks;
+      correctCountSpan.textContent = correctCount;
+      incorrectCountSpan.textContent = incorrectCount;
+      skippedCountSpan.textContent = skippedCount;
+      submitBtn.classList.add('hidden');
+      timerDisplay.textContent = timeUp ? 'Time Up!' : 'Quiz Submitted!';
+    }
+
+    submitBtn.addEventListener('click', () => submitQuiz());
+
+    restartBtn.addEventListener('click', () => {
+      questions.forEach((question) => {
+        const inputs = question.querySelectorAll('input');
+        inputs.forEach(input => input.checked = false);
+        const feedback = question.querySelector('.feedback');
+        feedback.classList.add('hidden');
+        feedback.classList.remove('text-green-600', 'text-red-600', 'text-gray-600');
+      });
+      resultDiv.classList.add('hidden');
+      submitBtn.classList.remove('hidden');
+      timeLeft = 15 * 60;
+      timerDisplay.textContent = '15:00';
+      timerDisplay.classList.remove('text-red-600');
+      timerDisplay.classList.add('text-pink-600');
+      startTimer();
+    });
+
+    startTimer();
+  </script>
+</body>
+</html>
